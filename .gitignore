@@ -1,6 +1,3 @@
-# Private database configuration
-database.php
-
 # Environment variables and secrets
 .env
 .env.*
@@ -15,3 +12,4 @@ database.php
 
 # Database exports (may contain private data)
 *.sql
+!database.sql
