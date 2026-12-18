@@ -50,6 +50,7 @@ CarCave/
 ├── contact.php             # Customer inquiries
 ├── dashboard.php            # Customer dashboard
 ├── database.php.example    # Database configuration template
+├── database.sql            # Database export file 
 ├── index.php               # Homepage
 ├── login.php               # Customer login
 ├── signup.php              # Customer registration
@@ -105,7 +106,7 @@ $password = "your_password";
 ### 4. Run the Application
 
 Place the project in your web server's document root, configure your database, and start Apache and MySQL.
-
+Import the database.sql file and ensure database connectivity is working
 Open the website in your browser using your local server address, for example:
 
 ```text
