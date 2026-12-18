@@ -1,0 +1,459 @@
+/*  Applied to all */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #292929;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+/* NAVIGATION BAR */
+
+.navbar {
+    background-color: #111111;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar h1 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.navbar nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.navbar a {
+    color: #eeeeee;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    color: #ff8500;
+}
+
+/* MAIN CONTENT */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    min-height: 60vh;
+}
+
+section {
+    background-color: white;
+    padding: 28px;
+    margin-bottom: 25px;
+    border: 1px solid #e7e7e7;
+    border-radius: 9px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+h2 {
+    color: #171717;
+    margin-top: 0;
+    margin-bottom: 20px;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background-color: #ff8500;
+    margin-top: 8px;
+}
+
+h3 {
+    color: #262626;
+    font-size: 19px;
+    font-weight: 600;
+}
+
+p {
+    margin-bottom: 15px;
+    color: #626262;
+}
+
+/* LINKS */
+a {
+    color: #e87500;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #b85b00;
+    text-decoration: underline;
+}
+
+/* BUTTONS */
+button,
+input[type="submit"],
+.nav-button {
+    background-color: #f58216;
+    color: #111111;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-block;
+}
+
+button:hover,
+input[type="submit"]:hover,
+.nav-button:hover {
+    background-color: #e36c00;
+    color: white;
+    transform: translateY(-2px);
+    text-decoration: none;
+}
+
+/* FORMS AND INPUTS */
+form {
+    width: 100%;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 7px;
+    font-weight: 600;
+    color: #292929;
+}
+
+input,
+select,
+textarea {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    padding: 11px 12px;
+    border: 1px solid #d8d8d8;
+    border-radius: 5px;
+    background-color: #fff;
+    max-width: 100%;
+    color: #292929;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+input[type="month"],
+select,
+textarea {
+    width: 100%;
+    max-width: 450px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #f58216;
+    box-shadow: 0 0 0 3px rgba(245, 130, 22, 0.13);
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+    width: auto;
+    accent-color: #f58216;
+}
+
+.account-form{
+    background-image: url('login.avif');
+      background-size: cover;       /* Scales image to cover the screen */
+      background-position: center;  /* Centers the image */
+      background-repeat: no-repeat; /* Prevents tiling */
+      margin: 0;
+}
+
+.account-form p{
+    color: #111111;
+    margin-bottom: 0px;
+}
+
+.error {
+    color: #d62828;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* FIELDSETS */
+fieldset {
+    background-color: white;
+    border: 1px solid #dedede;
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+legend {
+    color: #e87500;
+    font-weight: bold;
+    font-size: 19px;
+    padding: 0 10px;
+}
+
+/* CATEGORY CARDS */
+.category-card {
+    background-color: #1c1c1c;
+    padding: 25px;
+    border-radius: 9px;
+    text-align: center;
+    margin: 15px;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.category-card h3 {
+    color: white;
+    margin-bottom: 15px;
+}
+
+.category-card a {
+    display: inline-block;
+    background-color: #f58216;
+    color: #111111;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.category-card a:hover {
+    background-color: #e36c00;
+    color: white;
+}
+
+/* BROWSE CARS */
+article {
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+
+article:hover {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+article h3 {
+    margin-top: 0;
+    color: #202020;
+}
+
+.car-card {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    background-color: white;
+    padding: 22px;
+    margin: 20px 0;
+    border: 1px solid #e5e5e5;
+    border-radius: 9px;
+}
+
+.car-card:hover {
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.car-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.car-info h3 {
+    margin-top: 0;
+}
+
+.car-info p {
+    margin: 8px 0;
+}
+
+.car-info a {
+    display: inline-block;
+    margin-top: 12px;
+}
+
+.car-card img {
+    width: 40%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 7px;
+    flex-shrink: 0;
+}
+
+/*  HOMEPAGE - FEATURED CARS */
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.featured-card {
+    padding: 1px;
+    display: flex;
+    flex-direction: column;
+    background-color: #111111;
+    border: 3px solid #111111;
+    border-radius: 9px;
+    overflow: hidden;
+}
+
+.featured-card h3{
+    color: white;
+}
+
+.featured-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.featured-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.featured-card .car-info {
+    padding: 20px;
+}
+
+.featured-card .car-info h3 {
+    margin-top: 0;
+}
+
+.featured-card .car-info p {
+    margin: 8px 0;
+}
+
+/* IMAGES  */
+.image {
+    position: relative;
+    margin: 25px 0;
+}
+
+.image img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+}
+
+.image-label {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background-color: rgba(17, 17, 17, 0.9);
+    color: white;
+    padding: 15px 20px;
+    border-left: 4px solid #f58216;
+    border-radius: 5px;
+}
+
+.image-label span,
+.image-label strong {
+    display: block;
+}
+
+/* TABLES */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid #e5e5e5;
+    padding: 12px 14px;
+    text-align: left;
+}
+
+th {
+    background-color: #171717;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f8f8f8;
+}
+
+tr:hover {
+    background-color: #fff1e3;
+}
+
+/* LISTS */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* FOOTER  */
+footer {
+    background-color: #111111;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+    margin-top: 40px;
+    border-top: 3px solid #f58216;
+}
+
+footer h2,
+footer h3 {
+    color: white;
+}
+
+footer a {
+    color: #ff9b38;
+    margin: 0 8px;
+}
+
+footer a:hover {
+    color: white;
+}
+
+footer p {
+    color: #bdbdbd;
+    margin: 10px 0;
+}

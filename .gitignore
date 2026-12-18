@@ -1,0 +1,17 @@
+# Private database configuration
+database.php
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Temporary files
+*.log
+*.tmp
+
+# Database exports (may contain private data)
+*.sql
